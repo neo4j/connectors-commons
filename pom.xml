@@ -41,7 +41,7 @@
     </scm>
     <properties>
         <assertj-core.version>3.27.7</assertj-core.version>
-        <awaitility.version>4.3.0</awaitility.version>
+        <awaitility.version>4.4.0</awaitility.version>
         <build-resources.version>2026.07.1</build-resources.version>
         <jackson.version>2.23.0</jackson.version>
         <jboss-logging.version>3.6.3.Final</jboss-logging.version>
