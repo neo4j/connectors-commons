@@ -45,7 +45,7 @@
         <build-resources.version>2026.07.1</build-resources.version>
         <jackson.version>2.23.0</jackson.version>
         <jboss-logging.version>3.6.3.Final</jboss-logging.version>
-        <junit-bom.version>5.14.4</junit-bom.version>
+        <junit-bom.version>5.14.5</junit-bom.version>
         <keycloak.version>26.0.13</keycloak.version>
         <license-maven-plugin.version>5.1.2</license-maven-plugin.version>
         <license.id>neo4j_apache_v2</license.id>
