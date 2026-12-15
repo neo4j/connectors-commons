@@ -14,6 +14,8 @@ const val GITHUB_OWNER = "neo4j"
 const val GITHUB_REPOSITORY = "connectors-commons"
 const val MAVEN_DEFAULT_ARGS = "--no-transfer-progress --batch-mode --show-version"
 
+val MAVEN_VERSION = MavenBuildStep.MavenVersion.Bundled_3_9()
+
 const val NODE_DOCKER_IMAGE = "%ecr-registry-connectors%:node-24-latest"
 
 const val SEMGREP_DOCKER_IMAGE = "%ecr-registry-connectors%:semgrep-latest"
@@ -95,6 +97,7 @@ fun BuildSteps.runMaven(
 ): MavenBuildStep {
   val maven =
       this.maven {
+        mavenVersion = MAVEN_VERSION
         dockerImagePlatform = MavenBuildStep.ImagePlatform.Linux
         dockerImage = javaVersion.dockerImage
         dockerRunParameters =
@@ -123,8 +126,8 @@ fun BuildSteps.commitAndPush(
     this.name = name
     scriptContent =
         """
-          #!/bin/bash -eu              
-         
+          #!/bin/bash -eu
+
           git add $includeFiles
           git commit -m "$commitMessage"
           git push
