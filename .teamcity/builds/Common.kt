@@ -14,7 +14,7 @@ const val GITHUB_OWNER = "neo4j"
 const val GITHUB_REPOSITORY = "connectors-commons"
 const val MAVEN_DEFAULT_ARGS = "--no-transfer-progress --batch-mode --show-version"
 
-const val MAVEN_VERSION = MavenBuildStep.MavenVersion.Bundled_3_9()
+val MAVEN_VERSION = MavenBuildStep.MavenVersion.Bundled_3_9()
 
 const val NODE_DOCKER_IMAGE = "%ecr-registry-connectors%:node-24-latest"
 
